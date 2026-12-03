@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Nova Control (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Nova Control (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
