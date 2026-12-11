@@ -17,9 +17,22 @@
             </LinearGradientBrush>
         </Grid.Background>
         
+        <Rectangle Height="850" Width="1" Fill="#20FFFFFF" HorizontalAlignment="Left" Margin="280,0,0,0"/>
+        <Border Width="1500" Height="900" CornerRadius="25" BorderThickness="1" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="350,0,0,0">
+            <StackPanel  VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="30">
+                <TextBlock Text="Welcome Back" FontSize="60" FontFamily="Segoe UI" FontWeight="SemiBold" TextAlignment="Center"/>
+                <TextBlock Text="What brings you here?" FontSize="22" FontFamily="Segoe UI" TextAlignment="Center" Margin="0,0,0,0"/>
+            </StackPanel>
+            <Border.Background>
+                <SolidColorBrush Color="#1A000000"/>
+            </Border.Background>
+            <Border.BorderBrush>
+                <SolidColorBrush Color="#33FFFFFF"/>
+            </Border.BorderBrush>
+        </Border>
+
         <Border Width="220" Height="auto" CornerRadius="25" BorderThickness="1" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="25,0,0,0">
-                      
-            <StackPanel Orientation="Vertical" Spacing="15" Padding="16" VerticalAlignment="center">
+                <StackPanel Orientation="Vertical" Spacing="15" Padding="16" VerticalAlignment="center">
                 <TextBlock Text="NAVIGATOR" FontSize="12" FontFamily="Segoe UI" FontWeight="Normal" CharacterSpacing="500" HorizontalAlignment="Center" Foreground="#DDD5E9"/>
                 <Rectangle Height="1" Fill="#20FFFFFF" Margin="4,8,4,4"/>
                 <StackPanel Spacing="20">
@@ -38,7 +51,6 @@
             </Border.BorderBrush>
 
         </Border>
-        
 
     </Grid>
 </Page>
