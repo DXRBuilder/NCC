@@ -1,3 +1,4 @@
+using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
 
 // To learn more about WinUI, the WinUI project structure,
@@ -13,9 +14,40 @@ namespace Nova_Control
     {
         public MainPage()
         {
+
+            
             InitializeComponent();
+            ContentFrame.Navigate(typeof(PagesOfDoom.Welcome));
 
             // TODO: Add your initialization logic here.
+        }
+        private void ResourceMonitor_Click(object sender, RoutedEventArgs e)
+        {
+            //WelcomeOpening.Text = "Resource Monitor";
+            //WelcomeSub.Visibility = Visibility.Collapsed;
+        }
+
+        private void SystemLighting_Click(object sender, RoutedEventArgs e)
+        {
+            //WelcomeOpening.Text = "System Lighting";
+            //WelcomeSub.Visibility = Visibility.Collapsed;
+        }
+
+        private void GameLauncher_Click(object sender, RoutedEventArgs e)
+        {
+            //WelcomeOpening.Text = "Game Launcher";
+            //WelcomeSub.Visibility = Visibility.Collapsed;
+        }
+
+        private void MusicPlayer_Click(object sender, RoutedEventArgs e)
+        {
+            //WelcomeOpening.Text = "Music Player";
+            //WelcomeSub.Visibility = Visibility.Collapsed;
+        }
+
+        private void ResourceMonitor2_Click(object sender, RoutedEventArgs e)
+        {
+            ContentFrame.Navigate(typeof(PagesOfDoom.ResourceMonitor));
         }
     }
 }

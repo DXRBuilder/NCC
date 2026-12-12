@@ -19,10 +19,8 @@
         
         <Rectangle Height="850" Width="1" Fill="#20FFFFFF" HorizontalAlignment="Left" Margin="280,0,0,0"/>
         <Border Width="1500" Height="900" CornerRadius="25" BorderThickness="1" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="350,0,0,0">
-            <StackPanel  VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="30">
-                <TextBlock Text="Welcome Back" FontSize="60" FontFamily="Segoe UI" FontWeight="SemiBold" TextAlignment="Center"/>
-                <TextBlock Text="What brings you here?" FontSize="22" FontFamily="Segoe UI" TextAlignment="Center" Margin="0,0,0,0"/>
-            </StackPanel>
+            <Frame x:Name="ContentFrame"/>
+
             <Border.Background>
                 <SolidColorBrush Color="#1A000000"/>
             </Border.Background>
@@ -35,11 +33,11 @@
                 <StackPanel Orientation="Vertical" Spacing="15" Padding="16" VerticalAlignment="center">
                 <TextBlock Text="NAVIGATOR" FontSize="12" FontFamily="Segoe UI" FontWeight="Normal" CharacterSpacing="500" HorizontalAlignment="Center" Foreground="#DDD5E9"/>
                 <Rectangle Height="1" Fill="#20FFFFFF" Margin="4,8,4,4"/>
-                <StackPanel Spacing="20">
-                    <TextBlock Text="Resource monitors" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" HorizontalAlignment="Center"/>
-                    <TextBlock Text="System Lighting" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" HorizontalAlignment="Center"/>
-                    <TextBlock Text="Game Launcher" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" HorizontalAlignment="Center"/>
-                    <TextBlock Text="Music Player" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" HorizontalAlignment="Center"/>
+                <StackPanel Spacing="5">
+                    <Button Content="Resource Monitor" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="10" Padding="10" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" Click="ResourceMonitor2_Click"/>
+                    <Button Content="System Lighting" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="10" Padding="10" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" Click="SystemLighting_Click"/>
+                    <Button Content="Game Launcher" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="10" Padding="10" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" Click="GameLauncher_Click"/>
+                    <Button Content="Music Player" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="10" Padding="10" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" Click="MusicPlayer_Click"/>
                 </StackPanel>
             </StackPanel>
 
