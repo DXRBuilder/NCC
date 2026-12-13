@@ -27,4 +27,8 @@ public sealed partial class ResourceMonitor : Page
     {
         InitializeComponent();
     }
+    private void CPU_Thonk(object sender, RoutedEventArgs e)
+    {
+        ResourcesMonitor.Navigate(typeof(CPU));
+    }
 }

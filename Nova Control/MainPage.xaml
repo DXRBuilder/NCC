@@ -35,9 +35,9 @@
                 <Rectangle Height="1" Fill="#20FFFFFF" Margin="4,8,4,4"/>
                 <StackPanel Spacing="5">
                     <Button Content="Resource Monitor" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="10" Padding="10" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" Click="ResourceMonitor2_Click"/>
-                    <Button Content="System Lighting" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="10" Padding="10" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" Click="SystemLighting_Click"/>
+                    <!--<Button Content="System Lighting" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="10" Padding="10" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" Click="SystemLighting_Click"/>
                     <Button Content="Game Launcher" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="10" Padding="10" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" Click="GameLauncher_Click"/>
-                    <Button Content="Music Player" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="10" Padding="10" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" Click="MusicPlayer_Click"/>
+                    <Button Content="Music Player" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" CornerRadius="10" Padding="10" FontSize="15" FontFamily="Bahnschrift" FontWeight="Normal" Click="MusicPlayer_Click"/>-->
                 </StackPanel>
             </StackPanel>
 

@@ -9,6 +9,37 @@
     mc:Ignorable="d">
 
     <Grid>
-        <TextBlock Text="Resource Monitor" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <TextBlock Text="Resource Monitor" FontSize="32" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="685,40,0,0"/>
+        <Border VerticalAlignment="Center" HorizontalAlignment="Left" Padding="16" Margin="50,0,0,0" CornerRadius="25">
+            <StackPanel VerticalAlignment="Stretch" HorizontalAlignment="Center" Padding="16" Spacing="25">
+                <Button Content="CPU" Click="CPU_Thonk" Background="Transparent" BorderThickness="0" HorizontalAlignment="Center"/>
+                <TextBlock Text="GPU" HorizontalAlignment="Center"/>
+                <TextBlock Text="Memory" HorizontalAlignment="Center"/>
+                <TextBlock Text="Storage" HorizontalAlignment="Center"/>
+                <TextBlock Text="Network" HorizontalAlignment="Center"/>
+            </StackPanel>
+
+
+            <Border.Background>
+                <SolidColorBrush Color="#1FFFFFFF"/>
+            </Border.Background>
+            <Border.BorderBrush>
+                <SolidColorBrush Color="#33FFFFFF"/>
+            </Border.BorderBrush>
+            
+        </Border>
+
+        <Border VerticalAlignment="Center" HorizontalAlignment="Left" Padding="16" Margin="220,80,0,0" Width="1220" Height="730" CornerRadius="25">
+
+            <Frame x:Name="ResourcesMonitor"/>
+
+            <Border.Background>
+                <SolidColorBrush Color="#1FFFFFFF"/>
+            </Border.Background>
+            <Border.BorderBrush>
+                <SolidColorBrush Color="#33FFFFFF"/>
+            </Border.BorderBrush>
+
+        </Border>
     </Grid>
 </Page>
