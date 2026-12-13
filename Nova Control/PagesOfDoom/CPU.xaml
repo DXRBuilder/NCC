@@ -29,5 +29,6 @@
         <TextBlock x:Name="Speed" Text="Speed :" FontFamily="Bahnschrift" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="50,600,0,0"/>
         <TextBlock x:Name="Util"  Text="Utilization :" FontFamily="Bahnschrift" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="50,650,0,0"/>
         <TextBlock x:Name="CPU_Temp" Text="Tempterature:" FontFamily="Bahnschrift" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="500,600,0,0"/>
+        <TextBlock x:Name="Max_Clock" Text="Max Clock Speed :" FontFamily="Bahnschrift" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="500,650,0,0"/>
     </Grid>
 </Page>

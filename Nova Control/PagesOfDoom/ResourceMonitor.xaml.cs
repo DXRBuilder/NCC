@@ -30,5 +30,7 @@ public sealed partial class ResourceMonitor : Page
     private void CPU_Thonk(object sender, RoutedEventArgs e)
     {
         ResourcesMonitor.Navigate(typeof(CPU));
+
+        Generic_stuff.Visibility = Visibility.Collapsed;
     }
 }

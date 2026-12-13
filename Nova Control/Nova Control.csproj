@@ -58,6 +58,8 @@
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="*" />
     <PackageReference Include="Microsoft.WindowsAppSDK" Version="*" />
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools.WinApp" Version="*" />
+    <PackageReference Include="System.Diagnostics.PerformanceCounter" Version="11.0.1" />
+    <PackageReference Include="System.Management" Version="11.0.1" />
   </ItemGroup>
   <ItemGroup>
     <Page Update="PagesOfDoom\CPU.xaml">
