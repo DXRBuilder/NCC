@@ -34,26 +34,43 @@ public sealed partial class CPU : Page
 
     private async Task DCPU()
     {
-       var CPUtitle = await Task.Run(() => 
-       { 
-           var yopc = new Computer
-           {
-               IsCpuEnabled = true
-           };
+        var CPUtitle = await Task.Run(() =>
+        {
+        var yopc = new Computer
+        {
+            IsCpuEnabled = true
+        };
 
-           yopc.Open();
+        yopc.Open();
 
-           try
-           {
-               foreach (var hardware in yopc.Hardware)
-               {
-                   if (hardware.HardwareType == HardwareType.Cpu)
-                   {
-                       return hardware.Name;
+        try
+        {
+            foreach (var hardware in yopc.Hardware)
+            {
+                if (hardware.HardwareType == HardwareType.Cpu)
+                {
+                    hardware.Update();
+                    float? temp = null;
+
+                    foreach (var Limbs in hardware.Sensors)
+                    {
+                            if (Limbs.SensorType == SensorType.Temperature)
+                            {
+                                System.Diagnostics.Debug.WriteLine(
+                                    $"{Limbs.Name}: {Limbs.Value} °C");
+                            } // This is for debugging purposes, to see all temperature sensors and their values.
+
+                            if (Limbs.SensorType == SensorType.Temperature && Limbs.Name == "Core (Tctl/Tdie)")
+                           {
+                               temp = Limbs.Value;
+                           }
+                       }
+
+                       return (Name: hardware.Name, Temp: temp );
                    }
                }
 
-               return "CPU Unrecognized.";
+               return (Name: "CPU Unrecognized.", Temp: (float?)null);
            }
            finally
            {
@@ -61,7 +78,9 @@ public sealed partial class CPU : Page
            }
        });
 
-        CPU_Name.Text = $"Processor: {CPUtitle}";
+        CPU_Name.Text = $"Processor: {CPUtitle.Name}";
+
+        CPU_Temp.Text = CPUtitle.Temp.HasValue ? $"Temperature: {CPUtitle.Temp.Value:F1} °C" : "Temperature: Idk. Do you know?";
 
     }
     
