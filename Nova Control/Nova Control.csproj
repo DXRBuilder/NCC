@@ -17,7 +17,11 @@
   </PropertyGroup>
   <ItemGroup>
     <None Remove="PagesOfDoom\CPU.xaml" />
+    <None Remove="PagesOfDoom\GPU.xaml" />
+    <None Remove="PagesOfDoom\Memory.xaml" />
+    <None Remove="PagesOfDoom\Network.xaml" />
     <None Remove="PagesOfDoom\ResourceMonitor.xaml" />
+    <None Remove="PagesOfDoom\Storage.xaml" />
     <None Remove="PagesOfDoom\Welcome.xaml" />
   </ItemGroup>
 
@@ -61,6 +65,26 @@
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools.WinApp" Version="*" />
     <PackageReference Include="System.Diagnostics.PerformanceCounter" Version="11.0.1" />
     <PackageReference Include="System.Management" Version="11.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="PagesOfDoom\Network.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="PagesOfDoom\Storage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="PagesOfDoom\Memory.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="PagesOfDoom\GPU.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
   </ItemGroup>
   <ItemGroup>
     <Page Update="PagesOfDoom\CPU.xaml">

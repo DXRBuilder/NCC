@@ -27,10 +27,35 @@ public sealed partial class ResourceMonitor : Page
     {
         InitializeComponent();
     }
-    private void CPU_Thonk(object sender, RoutedEventArgs e)
+
+    private void NavigateTo(Type page)
     {
-        ResourcesMonitor.Navigate(typeof(CPU));
+        ResourcesMonitor.Navigate(page);
 
         Generic_stuff.Visibility = Visibility.Collapsed;
+    }
+    private void CPU_Thonk(object sender, RoutedEventArgs e)
+    {
+        NavigateTo(typeof(CPU));
+    }
+
+    private void GPU_Thonk(object sender, RoutedEventArgs e)
+    {
+        NavigateTo(typeof(GPU));
+    }
+
+    private void Ram_Thonk(object sender, RoutedEventArgs e)
+    {
+        NavigateTo(typeof(Memory));
+    }
+
+    private void Nvme_Thonk(object sender, RoutedEventArgs e)
+    {
+        NavigateTo(typeof(Storage));
+    }
+
+    private void Wife_Thonk(object sender, RoutedEventArgs e)
+    {
+        NavigateTo(typeof(Network));
     }
 }
