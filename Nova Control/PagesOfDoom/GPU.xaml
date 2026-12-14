@@ -14,7 +14,7 @@
         <TextBlock x:Name="GPU_Temp" Text="Temperature :" FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Top" FontWeight="Medium" HorizontalAlignment="Left" Margin="600,100,0,0"/>
         <TextBlock x:Name="VRAM" Text="VRAM :" FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="50,150,0,0"/>
         <TextBlock x:Name="GPU_Util" Text="Utilization :" FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Top" FontWeight="Medium" HorizontalAlignment="Left" Margin="600,150,0,0"/>
-        <Button Content="Advanced" VerticalAlignment="Bottom" HorizontalAlignment="Center" Background="Transparent" BorderThickness="0" Margin="0,0,0,0" FontFamily="Bahnschrift" FontSize="20"/>
+        <Button x:Name="GPU_Advanced" Content="Advanced" VerticalAlignment="Bottom" HorizontalAlignment="Center" Background="Transparent" BorderThickness="0" Margin="0,0,0,0" FontFamily="Bahnschrift" FontSize="20" Padding="12,10,12,6"/>
 
         <Border Height="200" Width="1100" CornerRadius="22" Margin="0,0,0,75">
 
