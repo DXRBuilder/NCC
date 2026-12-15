@@ -42,7 +42,7 @@
 
         </Border>
 
-        <Button x:Name="RamAdvanced" Content="Advanced" VerticalAlignment="Top" HorizontalAlignment="Center" Background="Transparent" BorderThickness="0" Margin="1000,15,0,0" FontFamily="Bahnschrift" FontSize="20" Padding="12,10,12,6"/>
+        <Button x:Name="StorageAdvanced" Content="Advanced" VerticalAlignment="Top" HorizontalAlignment="Center" Background="Transparent" BorderThickness="0" Margin="1000,15,0,0" FontFamily="Bahnschrift" FontSize="20" Padding="12,10,12,6"/>
 
     </Grid>
 </Page>
