@@ -9,6 +9,36 @@
     mc:Ignorable="d">
 
     <Grid>
+        <TextBlock Text="Network" FontFamily="Segoe UI" FontSize="30" FontWeight="SemiBold" VerticalAlignment="Top" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+        <Rectangle Height="1" Width="1150" Fill="#20FFFFFF" Margin="0,0,0,550"/>
+        <Rectangle Height="1" Width="1150" Fill="#20FFFFFF" VerticalAlignment="Bottom" Margin="0,0,0,45"/>
+        <TextBlock x:Name="SendNet" Text="Send  :" FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Bottom" FontWeight="Medium" HorizontalAlignment="Left" Width="525" TextAlignment="Center" Margin="40,0,0,67"/>
+        <TextBlock x:Name="ReceiveNet" Text="Receive :" FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Bottom" FontWeight="Medium" HorizontalAlignment="Right" TextAlignment="Center" Width="525" Margin="0,0,40,67"/>
+        <Border Height="450" Width="525" CornerRadius="22" HorizontalAlignment="Left" Margin="40,0,0,0">
 
+            <TextBlock Text="Send"  FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="30,25,0,0"/>
+
+            <Border.Background>
+                <SolidColorBrush Color="#29364D"/>
+            </Border.Background>
+            <Border.BorderBrush>
+                <SolidColorBrush Color="#29364D"/>
+            </Border.BorderBrush>
+
+        </Border>
+
+        <Border Height="450" Width="525" CornerRadius="22" HorizontalAlignment="Right" Margin="0,0,40,0">
+
+            <TextBlock Text="Receive"  FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="30,25,0,0"/>
+
+            <Border.Background>
+                <SolidColorBrush Color="#29364D"/>
+            </Border.Background>
+            <Border.BorderBrush>
+                <SolidColorBrush Color="#29364D"/>
+            </Border.BorderBrush>
+
+        </Border>
+        <Button x:Name="NetAdvanced" Content="Advanced" VerticalAlignment="Bottom" HorizontalAlignment="Center" Background="Transparent" BorderThickness="0" Margin="0,0,0,0" FontFamily="Bahnschrift" FontSize="20" Padding="12,10,12,6"/>
     </Grid>
 </Page>
