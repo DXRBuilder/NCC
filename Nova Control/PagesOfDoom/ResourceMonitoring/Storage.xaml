@@ -9,6 +9,40 @@
     mc:Ignorable="d">
 
     <Grid>
+        <TextBlock Text="Storage" FontFamily="Segoe UI" FontSize="30" FontWeight="SemiBold" VerticalAlignment="Top" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+        <Rectangle Height="1" Width="1150" Fill="#20FFFFFF" Margin="0,0,0,550"/>
+        <TextBlock x:Name="DiskName1" Text="Disk Name :" FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Top" FontWeight="Medium" HorizontalAlignment="Left" Margin="50,100,0,0"/>
+        <TextBlock x:Name="DiskAT" Text="Active Time :" FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Top" FontWeight="Medium" HorizontalAlignment="Left" Margin="600,100,0,0"/>
+        <TextBlock x:Name="DiskR" Text="Read :" FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="50,145,0,0"/>
+        <TextBlock x:Name="DiskW" Text="Write :" FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Top" FontWeight="Medium" HorizontalAlignment="Left" Margin="600,145,0,0"/>
+
+        <Border Height="230" Width="1100" CornerRadius="22" Margin="0,0,0,90">
+
+            <TextBlock Text="Active time" FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="30,25,0,0"/>
+
+            <Border.Background>
+                <SolidColorBrush Color="#29364D"/>
+            </Border.Background>
+            <Border.BorderBrush>
+                <SolidColorBrush Color="#29364D"/>
+            </Border.BorderBrush>
+
+        </Border>
+
+        <Border Height="230" Width="1100" CornerRadius="22" Margin="0,420,0,0">
+
+            <TextBlock Text="Disk Transfer Rate" FontSize="20" FontFamily="Bahnschrift" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="30,25,0,0"/>
+
+            <Border.Background>
+                <SolidColorBrush Color="#29364D"/>
+            </Border.Background>
+            <Border.BorderBrush>
+                <SolidColorBrush Color="#29364D"/>
+            </Border.BorderBrush>
+
+        </Border>
+
+        <Button x:Name="RamAdvanced" Content="Advanced" VerticalAlignment="Top" HorizontalAlignment="Center" Background="Transparent" BorderThickness="0" Margin="1000,15,0,0" FontFamily="Bahnschrift" FontSize="20" Padding="12,10,12,6"/>
 
     </Grid>
 </Page>
