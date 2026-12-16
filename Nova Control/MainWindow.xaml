@@ -18,17 +18,70 @@
             <RowDefinition Height="*" />
         </Grid.RowDefinitions>
 
-        <TitleBar x:Name="AppTitleBar" Title="Nova Control">
-            <TitleBar.IconSource>
-                <ImageIconSource ImageSource="Assets/AppIcon.ico" />
-            </TitleBar.IconSource>
-        </TitleBar>
+        <Grid Grid.Row="0" Height="48">
 
-        <!--
-            The Frame hosts pages for your application content. Add your UI to
-            MainPage.xaml rather than here so you can use Page features such as
-            navigation events and the Loaded lifecycle.
-        -->
+            <Border BorderThickness="1" CornerRadius="0">
+
+                <Border.Background>
+
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                        <GradientStop Offset="0" Color="#594064"/>
+                        <GradientStop Offset="0.05" Color="#7f517f"/>
+                        <GradientStop Offset="0.7" Color="#253352"/>
+                        <GradientStop Offset="1" Color="#172335"/>
+                    </LinearGradientBrush>
+
+                </Border.Background>
+
+                <Border.BorderBrush>
+
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                        <GradientStop Offset="0" Color="#9070B8"/>
+                        <GradientStop Offset="0.5" Color="#605DA8"/>
+                        <GradientStop Offset="1" Color="#45638C"/>
+                    </LinearGradientBrush>
+
+                </Border.BorderBrush>
+
+                <Viewbox Stretch="Fill" IsHitTestVisible="False">
+                    <Canvas Height="150" Width="2172">
+                        <Canvas.Clip>
+
+                            <RectangleGeometry Rect="0,0,2172,150"/>
+
+                        </Canvas.Clip>
+
+                        <Image Source="/Assets/tnwro.png" Height="724" Width="2172" Stretch="Fill" Canvas.Top="-270" Opacity="0.4"/>
+
+                        <!--NOTE TO SELF: Before you crash out again; 150 and -270 are just guesses of what would look right, the only one that was calculated was 2172 and 724. I had to use Canvas.Top otherwise it wouldnt be visible as it will be stuck below the bar.-->
+
+                    </Canvas>
+                </Viewbox>
+
+            </Border>
+
+            <TitleBar x:Name="AppTitleBar" Background="Transparent" Height="48" Foreground="White">
+                <TitleBar.LeftHeader>
+                    <StackPanel Spacing="16" Margin="16,0,0,0" Orientation="Horizontal" VerticalAlignment="Center">
+                        
+                        <TextBlock Text="NOVA CONTROL" FontFamily="Bahnschrift" VerticalAlignment="Center" FontSize="15" FontWeight="SemiBold" Foreground="#FFFFFFFF" CharacterSpacing="350" Margin="50,5,0,0"/>
+
+                        <Border Background="#20FFFFFF" Padding="10,4" CornerRadius="10">
+
+                            <TextBlock FontSize="12" Text="v0.1.0"/>
+                            
+                        </Border>
+                    
+                    </StackPanel>
+                </TitleBar.LeftHeader>
+            </TitleBar>
+            <Border HorizontalAlignment="Left" Margin="20,0,0,0" Height="35" Width="auto" CornerRadius="10">
+                <Image Source="/Assets/TrueLogo2.png" Margin="0,0,0,0"/>
+            </Border>
+
+            <Rectangle Height="25" Width="1" Margin="320,0,0,0" HorizontalAlignment="Left" VerticalAlignment="Center" Fill="#20FFFFFF"/>
+
+        </Grid>
         <Frame x:Name="RootFrame" Grid.Row="1" />
     </Grid>
 </Window>

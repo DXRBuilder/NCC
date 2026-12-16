@@ -19,7 +19,13 @@ namespace Nova_Control
             ExtendsContentIntoTitleBar = true;
             SetTitleBar(AppTitleBar);
 
-            AppWindow.SetIcon("Assets/AppIcon.ico");
+            AppWindow.TitleBar.ButtonBackgroundColor = Microsoft.UI.Colors.Transparent;
+
+            AppWindow.TitleBar.ButtonInactiveBackgroundColor = Microsoft.UI.Colors.Transparent;
+
+            AppWindow.SetIcon(System.IO.Path.Combine("Assets", "NovaIcon.ico"));
+
+            AppWindow.TitleBar.PreferredHeightOption = Microsoft.UI.Windowing.TitleBarHeightOption.Tall;
 
             // Navigate the root frame to the main page on startup.
             RootFrame.Navigate(typeof(MainPage));
